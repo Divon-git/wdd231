@@ -865,3 +865,122 @@ dialog::backdrop {
         transform: none;
     }
 }
+
+.pageMessage {
+    margin-bottom: 3rem;
+}
+
+
+.discover-main section {
+    margin: 1.5rem;
+    /* margin: 2rem 1rem 0 2rem; */
+    /* border: 1px solid  rgb(52, 67, 80); */
+    background-color:  aliceblue;
+    border-radius: 10px;
+    overflow: hidden;
+    
+    display: grid;
+    grid-template-areas: 
+    "name"
+    "image"
+    "category"
+    "desc"
+    "address";
+}
+
+.discover-main section h2 {
+    margin: 1rem 10px;
+    grid-area: name;
+}
+
+.discover-main img {
+    width: 100%;
+    grid-area: image;
+
+}
+
+
+
+
+.discover-main section p {
+    margin: 1rem 10px;
+    grid-area: desc;
+}
+
+.address {
+    margin: 1rem 10px;
+    display: block;
+    grid-area: address;
+    
+}
+
+.category {
+    grid-area: category;
+    margin: 1rem 10px;
+}
+
+.nature,
+.park,
+.art,
+.waterPark,
+.beach,
+.apapa,
+.museum,
+.recreation {
+    width: fit-content;
+    height: fit-content;
+    padding: .2rem;
+    border-radius: 20px;
+}
+
+.welcomMessage {
+    margin: 1rem;
+}
+
+.pagetext {
+    text-align: center;
+    margin: 1rem 1rem 4rem 1rem;
+    color: var(--secondary-color);
+}
+
+.nature {
+    background-color: #002e0e;
+    color: #f7f7f7;
+    
+}
+
+.art {
+    background-color: var(--primary-color-gold);
+}
+
+.park {
+    background-color: #075c21;
+    color: #d4ffda;
+
+}
+
+.waterPark {
+    background-color: rgb(147, 198, 255);
+
+}
+
+.beach {
+    background-color: rgb(147, 198, 255);
+
+}
+
+.apapa {
+    background-color: var(--primary-color-gold);
+}
+
+.recreation {
+    background-color: var(--secondary-color);
+    color: rgb(255, 255, 255);
+}
+
+.museum {
+    background-color: rgb(248, 161, 80);
+
+}
+
+
