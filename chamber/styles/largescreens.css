@@ -28,7 +28,7 @@
         
     }
 
-    ul {
+    .site-nav ul {
         display: flex;
         gap: 2rem;
     }
@@ -98,24 +98,25 @@
 
 
 
-     .membership-layout {
-        grid-template-columns: 1.3fr 1fr;
-        align-items: start;
-        gap: 2rem;
+    .formAndlevels {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 1rem), 1fr));
+    align-items: self-start;
     }
 
-    .membership-levels {
+    .levelCards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        
+    }
+
+    .MemberLevels {
         position: sticky;
         top: 1rem;
+        margin-top: 0;
+
     }
 
-    .level-cards {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .modal-content ul {
-        display: block;
-    }
 
     .discover-main img:hover {
         filter: saturate(200%);

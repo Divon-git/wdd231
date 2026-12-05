@@ -1,5 +1,6 @@
 @media screen and (min-width: 650px){
     .discover-main section {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
         grid-template-areas: 
     "image name"
     "image category"
@@ -7,9 +8,12 @@
     "image address";
     }
 
-
     .discover-main img {
-        height: 100%;
+        width: 100%;
+        height: auto;
+        display: block;
+        align-self: center;
+        object-fit: cover;
     }
 
 }

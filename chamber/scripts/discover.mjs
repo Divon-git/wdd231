@@ -26,6 +26,7 @@ if (lastvisited === null) {
       console.table("Back so soon? Awsome!")
    }else {  
       const daysLast = Math.floor(diference / aDay);
+      console.log(daysLast);
       if (dayWord > 1) {
          dayWord = "days"
       }else {

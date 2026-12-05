@@ -16,7 +16,7 @@ const getData = async () => {
 
         const data = await response.json();
 
-        console.log(data);
+        // console.log(data);
 
         displayData(data.companies);
 
