@@ -1008,6 +1008,134 @@ dialog::backdrop {
     margin-bottom: 1.5rem;
 }
 
+/* calclate  */
+
+.calculator body {
+    margin: 0;
+    background-color: var(--background-color);
+
+}
+
+.calculator {
+    width: min(90%, 900px);
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.calculator-intro {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.calculator .eyebrow {
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.calculator-intro h1 {
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+}
+
+.calculator-intro p {
+    line-height: 1.6;
+    max-width: 550px;
+    margin: 0.5rem auto;
+}
+
+.calculator-section,
+.results-section {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    border-bottom: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+
+}
+
+.calculator-section h2,
+.results-section h2 {
+    margin-top: 0;
+}
+
+.results-section h2,
+.results-section p {
+    text-align: center;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 1.2rem 0;
+
+}
+
+.form-group label {
+    font-weight: bold;
+}
+
+.calculator input,
+.calculator select {
+    padding: 0.9rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.calculator button {
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all .5s ease;
+}
+
+.calculator button:hover {
+    background-color: var(--secondary-color);
+    color: var(--dark-color);
+}
+
+.result-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.result-card {
+    background-color: var(--card-color);
+    padding: 1.5rem 1rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.result-card span {
+    display: block;
+    margin-bottom: 0.8rem;
+    font-size: 0.9rem;
+}
+
+.result-card strong {
+    font-size: 1.5rem;
+    color: #b38b35;
+}
+
+.result-note {
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.result-message {
+    line-height: 1.5;
+}
+
 
 
 .site-footer {
@@ -1089,6 +1217,10 @@ dialog::backdrop {
     font-size: 0.75rem;
     
 }
+
+
+
+
 
 
 

@@ -1,3 +1,5 @@
+import getdate from "./date.js";
+
 const tileGrid = document.querySelector("#tileGrid");
 const tileInformation = document.querySelector("#tileInformation");
 
@@ -5,7 +7,9 @@ const tileData = "data/tiles.json";
 
 console.log("are you live")
 
-const getTileData = async () => {
+// geting data 
+
+const getTileData = async () => { 
 
     try {
         const response = await fetch(tileData);
@@ -16,13 +20,15 @@ const getTileData = async () => {
         }
 
         const data = await response.json();
-        console.table(data)
+        console.table(data);
         displayTileCards(data.tileData);
         displayTileInformation(data.tileData);
     }catch (err) {
         console.log(err)
     }
 }
+
+// display cards 
 
 function displayTileCards(data) {
     data.forEach(tile => {
@@ -181,3 +187,5 @@ tileInformation.addEventListener("click", (event) => {
 })
 
 getTileData()
+
+getdate()

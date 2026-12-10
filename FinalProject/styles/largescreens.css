@@ -63,6 +63,15 @@
 
     }
 
+    .calculator-intro h1 {
+        font-size: 3rem;
+    }
+
+    .calculator-section,
+    .result-section {
+        padding: 2.5rem;
+    }
+
     .footer-contact {
         justify-self: start;
     }

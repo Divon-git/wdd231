@@ -1,4 +1,4 @@
-
+import getdate from "./date.js";
 
 const storageKey = "tileSettingsSavedRooms";
 
@@ -231,5 +231,7 @@ clearRoomsButton.addEventListener("click", () => {
 });
 
 displaySavedRooms();
+
+getdate()
 
 

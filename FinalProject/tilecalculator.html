@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Divine Kalu">
+    <meta name="description" content="Calculate and get an Estimate of how many quantity of tiles will be enough for your project">
+
+    <title>Tile Calculator | Tile Settings</title>
+    <link rel="stylesheet" href="styles/normalize.css">
+
+    <link rel="icon" href="images/logo-image.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="styles/smallscreen.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/largescreens.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nova+Slim&display=swap" rel="stylesheet"> 
+
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/tilecalculator.mjs"></script>
+
+    <meta property="og:tile" content="Tile Calculator | Tile Settings">
+    <meta property="og:description" content="Calculate and get an Estimate of how many quantity of tiles will be enough for your project">
+    <meta property="og:image" content="https://divon-git.github.io/wdd231/FinalProject/images/ogimage.webp">
+    <meta property="og:url" content="https://divon-git.github.io/wdd231/FinalProject/tilecalculator.html">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">  
+</head>
+<body>
+     <header class="site-navigation">
+            <a href="index.html"> 
+            <img id="logoimage" src="images/logo-image.svg" width="80" alt="Tiles besing showcased to portray elegance">
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button"
+                aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-navigation">
+                <span class="menu-lines" aria-hidden="true"></span>
+            </button>
+
+
+            <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="measure.html" >Measure</a></li>
+                    <li><a href="tilecalculator.html" class="active" aria-current="page">Tile Calculator</a></li>
+
+                </ul>
+            </nav>
+        </header>
+        <main class="calculator">
+            <section class="calculator-intro">
+            <p class="eyebrow">PLAN YOUR PROJECT</p>
+            <h1>Tile Calculator</h1>
+            <p>
+                Planning a flooring project? Use our simple calculator
+                to estimate the number of tiles needed for your space.
+            </p>
+        </section>
+
+        <section class="calculator-section">
+            <h2>Calculate Your Tiles</h2>
+            <p>Enter your room measurements and select your preferred tile size.</p>
+
+            <form id="tileForm">
+                <div class="form-group">
+                            <label for="length">Room Length (metres)</label>
+                            <input type="number" id="length" name="lenght" placeholder="input a number" min="0.01" max="1000" step="any" required>
+
+                        </div>
+
+                         <div class="form-group">
+                            <label for="width">Room Width (meters)</label>
+                            <input type="number" id="width" name="width" placeholder="input a number" min="0.01" max="1000" step="any" required>
+
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tileSize">Select Tile Size</label>
+                            <select name="tileSize" id="tileSize" required>
+                                <option value="">Choose tile size</option>
+                                <option value="0.09">30 × 30 cm</option>
+                                <option value="0.16">40 × 40 cm</option>
+                                <option value="0.36">60 × 60 cm</option>
+                                <option value="0.72">60 × 120 cm</option>
+
+                            </select>
+                        </div>
+
+                        <button id="calculatorButton" type="submit">Calculate Tiles</button>
+
+
+            </form>
+        </section>
+
+        <section class="results-section" id="results" aria-label="result">
+            <h2>Your Calculation</h2>
+            <p class="result-message">
+                Your results will appear here after calculation.
+            </p>
+            <div class="result-details" hidden>
+
+                <div class="result-card">
+                    <span>Floor Area</span>
+                    <strong id="floorArea">0 m&sup2;</strong>
+                </div>
+
+                <div class="result-card">
+                    <span>Tiles Required</span>
+                    <strong id="tileCount">0</strong>
+                </div>
+
+                 <div class="result-card">
+                    <span>With 10% Extra</span>
+                    <strong id="extraTiles">0</strong>
+                </div>
+                
+            </div>
+            <p class="result-note">
+                We recommend purchasing an additional 10% to account
+                for cutting, breakage, and wastage.
+            </p>
+        </section>
+
+        </main>
+        <footer class="site-footer">
+
+        <div class="footer-contact">
+            <strong>Tile Settings</strong>
+            <a href="https://www.loom.com/share/5f1e1237c3f441e99be7b07dc9796f81"> <p>Description video</p>
+            </a>
+            <p>Final Project</p>
+            <p><a href="mailto:info@lagosenterp.ng">divonarts@gmail.com</a></p>
+        
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/Divon-git" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <img src="images/github.svg" alt="" width="26" height="26">
+            </a>
+
+            <a href="https://www.linkedin.com/in/divine-kalu-827a5926b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <img src="images/linkedin.svg" alt="" width="26" height="26">
+            </a>
+        </div>
+
+        <div class="footer-project">
+            <p> Course WDD231</p>
+            <p>Divine Kalu</p>
+            <p>&copy; <span id="currentyear"></span>Tile Settings</p>
+            <p id="lastModified"></p>
+        </div>
+
+    </footer>
+</body>
+</html>
