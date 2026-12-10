@@ -1,0 +1,92 @@
+@media screen and (min-width: 700px){
+    .menu-button {
+        display: none;
+    }
+
+    .site-navigation {
+        display: flex;
+        justify-content: space-around;
+        
+    }
+
+    .site-nav {
+        display: block;
+        background: none;
+    }
+
+    .site-nav a {
+        position: relative;
+        border-bottom: none;
+        border-radius: 10px;
+        top: 15px;
+        right: 50px;
+        padding: .1rem;
+        font-size: 1.2rem;
+        margin-top: 1.8rem;
+        color:  rgb(20, 44, 80);
+        
+        
+    }
+
+    .site-nav ul {
+        display: flex;
+        gap: 2rem;
+    }
+
+    .site-nav a:hover {
+        border: 2px solid rgb(238, 192, 93);
+        transform: translateY(-4px);
+        transition: 0.5s ease;
+        scale: 1.1;
+    }
+
+    .site-footer {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1.5fr;
+        align-items: center;
+        text-align: left;
+        padding: 3rem 5%;
+        gap: 2rem;
+    }
+
+    .tile-info-image:hover {
+        filter: saturate(200%);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.12);
+        transform: translateY(1px);
+        scale: 1.03;
+    }
+
+    .tile-card:hover {
+        transform: translateY(-2rem);
+        box-shadow: 0 12px 28px rgba(13, 15, 22, 0.12);
+
+
+    }
+
+    .footer-contact {
+        justify-self: start;
+    }
+
+    .socials {
+        justify-self: center;
+        gap: 1.5rem;
+    }
+
+    .footer-project {
+        justify-self: end;
+        text-align: right;
+        border-top: none;
+        border-left: 1px solid rgba(255, 255, 255, 0.3);
+        padding: 0 0 0 1.5rem;
+        width: auto;
+    }
+
+    .footer-project p {
+        font-size: 0.85rem;
+    }
+
+    .steps-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    }
+}

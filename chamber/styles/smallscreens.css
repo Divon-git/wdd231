@@ -358,7 +358,7 @@ a {
     width: 100%;
     height: auto;
     min-height: 420px;
-    max-height: 650px;
+    /* max-height: 650px; */
     object-fit: cover;
     object-position: center 65%; 
 }

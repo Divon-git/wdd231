@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Divine Kalu">
+    <meta name="description" content="Learn how to measure floor spaces accurately and calculate the tile quantities needed for your project.">
+
+    <title>Measure | Tile Settings</title>
+    <link rel="stylesheet" href="styles/normalize.css">
+
+    <link rel="icon" href="images/logo-image.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="styles/smallscreen.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/largescreens.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nova+Slim&display=swap" rel="stylesheet"> 
+
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/measure.mjs"></script>
+
+    <meta property="og:tile" content="Measure | Tile Settings">
+    <meta property="og:description" content="Learn how to measure floor spaces accurately and calculate the tile quantities needed for your project.">
+    <meta property="og:image" content="https://divon-git.github.io/wdd231/FinalProject/images/ogimage.webp">
+    <meta property="og:url" content="https://divon-git.github.io/wdd231/FinalProject/index.html">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">  
+</head>
+<body>  
+    <header class="site-navigation">
+            <a href="index.html"> 
+            <img id="logoimage" src="images/logo-image.svg" width="80" alt="Tiles besing showcased to portray elegance">
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button"
+                aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-navigation">
+                <span class="menu-lines" aria-hidden="true"></span>
+            </button>
+
+
+            <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="measure.html" class="active" aria-current="page">Measure</a></li>
+                    <li><a href="tilecalculator.html">Tile Calculator</a></li>
+
+                </ul>
+            </nav>
+        </header>
+        <main class="measureMain">
+            <section class="steps-section sectionContainer">
+                <div class="sectionHeading">
+                    <h1>How to Measure a Room</h1>
+                    <p class="eyebrow">Four simple steps</p>
+                    <p>
+                      You only need a tape measure, a place to record your
+                      numbers, and a little care.  
+                    </p>
+                    <h2 class="stepintro">Steps</h2>
+                </div>
+
+                <div class="steps-grid">
+                    <article class="step-card">
+                        <div class="step-number">01</div>
+                        <h3>Gather Your Tools</h3>
+                        <p>
+                             Get a tape measure, a pen, and paper or use the
+                             measurement saver below to record your results.
+                        </p>
+                    </article>
+                    
+
+                     <article class="step-card">
+                        <div class="step-number">02</div>
+                        <h3>Measure the Length</h3>
+                        <p>
+                             Measure one side of the floor from one wall to the
+                             opposite wall. Record the result in metres.
+                        </p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-number">03</div>
+                        <h3>Measure the Width</h3>
+                        <p>
+                            Measure the other side of the floor, from one wall
+                            to the opposite wall. Record this number too.
+                        </p>
+                    </article>
+
+                    <article class="step-card">
+                        <div class="step-number">04</div>
+                        <h3>Calculate the Area</h3>
+                        <p>
+                           Multiply the length by the width to find the floor
+                           area in square metres (m²).
+                        </p>
+                    </article>
+
+                    
+                </div>
+            </section>
+
+            <section class="formula-section">
+                <div class="formula-content">
+                    <p class="eyebrow darker">The simple formula</p>
+                    <h2>How Do You Calculate Floor Area?</h2>
+                    <div class="formula">
+                        Area = Length × Width
+                    </div>
+
+                    <p>
+                        For example, a room that is 5 metres long and 4 metres
+                        wide has an area of 20 square metres.
+                    </p>
+                    <div class="example">
+                        <span>5 m x 4 m</span>
+                        <strong>= 20 m&sup2;</strong>
+                    </div>
+                    <p class="formula-note">
+                        This calculation assumes your room has a rectangular
+                        floor. For an irregularly shaped room, divide the floor
+                        into smaller rectangles, calculate each area, and add
+                        them together.
+                    </p>
+                </div>
+            </section>
+
+            <section class="measurement-tool sectionContainer" id="room-measurements">
+                <div class="sectionHeading">
+                    <p class="eyebrow">Your personal measurement list</p>
+                    <h2>Calculate and Save Your Rooms</h2>
+                    <p>
+                        Enter each room below. Your measurements will be saved
+                        in this browser so you can revisit them later.
+                    </p>
+                </div>
+
+                <form id="measurementForm" class="measurement-form">
+                    <div class="form-field">
+                        <label for="roomName">Room name</label>
+                        <input type="text" id="roomName" name="roomName" placeholder="e.g Living Room" required>
+                    </div>
+
+                    <div class="dimensions-grid">
+                        <div class="form-field">
+                            <label for="roomLength">Length (metres)</label>
+                            <input type="number" id="roomLength" name="roomLenght" placeholder="input a number" min="0.01" max="1000" step="0.01" required>
+
+                        </div>
+
+                         <div class="form-field">
+                            <label for="roomWidth">Width (metres)</label>
+                            <input type="number" id="roomWidth" name="roomWidth" placeholder="input a number" min="0.01" max="1000" step="0.01" required>
+
+                        </div>
+                    </div>
+
+                    <button class="button primary-button" type="submit">Calculate and Save Room</button>
+                        
+                     <p class="note">
+                        Your saved rooms stay in this browser's local storage.
+                     </p>   
+                        
+                </form>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+
+                <section class="saved-rooms" aria-labeldby="saved room heading">
+                    <div class="saved-heading">
+                        <h3 id="savedRoomsHeading">Your saved Rooms</h3>
+                        <button id="clearRoomsButton" class="button secondary-button" type="button">
+                            Clear All
+                        </button>
+                    </div>
+
+                    <p id="emptyMessage" class="empty-message">
+                        You haven't saved any rooms yet. Add your first room above.
+                    </p>
+
+                    <div id="savedRoomsList" class="saved-rooms-list"></div>
+
+                    <div class="total-area">
+                        <span>Total floor area</span>
+                        <strong id="totalArea">0.00 m&sup2;</strong>
+                    </div>
+                </section>
+
+                
+            </section>
+
+            <section class="tile-planning-tip">
+                <div class="tip-content">
+                    <p class="eyebrow">Before buying tiles</p>
+                    <h2>Remember to Allow for Extra Tiles</h2>
+
+                    <p>
+                        Your room's floor area is a starting point, not always
+                        the exact amount of tiles to purchase. Cutting, breakage,
+                        the tile layout, and the coverage stated on each carton
+                        can affect the quantity you need. 
+                    </p>
+
+                    <a class="button primary-button" href="tilecalculator.html">
+                        Go to the Tile Calculator
+                    </a>
+                </div>
+            </section>
+        </main>
+        <footer class="site-footer">
+
+        <div class="footer-contact">
+            <strong>Tile Settings</strong>
+            <a href="#"> <p>Description video</p>
+            </a>
+            <p>Final Project</p>
+            <p><a href="mailto:info@lagosenterp.ng">divonarts@gmail.com</a></p>
+        
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/Divon-git" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <img src="images/github.svg" alt="" width="26" height="26">
+            </a>
+
+            <a href="https://www.linkedin.com/in/divine-kalu-827a5926b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <img src="images/linkedin.svg" alt="" width="26" height="26">
+            </a>
+        </div>
+
+        <div class="footer-project">
+            <p> Course WDD231</p>
+            <p>Divine Kalu</p>
+            <p>&copy; <span id="currentyear"></span>Tile Settings</p>
+            <p id="lastModified"></p>
+        </div>
+
+    </footer>
+</body>
+</html>

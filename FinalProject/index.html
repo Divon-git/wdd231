@@ -6,33 +6,185 @@
     <meta name="author" content="Divine Kalu">
     <meta name="description" content="Plan your flooring project with Tile Settings. Explore tile types and sizes, measure your room, and calculate your tile requirements.">
 
-    <title>Tile Settings</title>
+    <title>Home | Tile Settings</title>
     <link rel="stylesheet" href="styles/normalize.css">
 
     <link rel="icon" href="images/logo-image.ico" type="image/x-icon">
 
     <link rel="stylesheet" href="styles/smallscreen.css">
+    <link rel="stylesheet" href="styles/medium.css">
     <link rel="stylesheet" href="styles/largescreens.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption:ital@0;1&display=swap" rel="stylesheet">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Nova+Slim&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nova+Slim&display=swap" rel="stylesheet"> 
+
+
+    <script src="scripts/navigation.js" defer></script>
     <script type="module" src="scripts/home.mjs"></script>
 
     <meta property="og:tile" content="Tile Settings">
     <meta property="og:description" content="Plan your flooring project with Tile Settings. Explore tile types and sizes, measure your room, and calculate your tile requirements.">
-    <meta property="og:image" content="#">
-    <meta property="og:url" content="#">
+    <meta property="og:image" content="https://divon-git.github.io/wdd231/FinalProject/images/ogimage.webp">
+    <meta property="og:url" content="https://divon-git.github.io/wdd231/FinalProject/index.html">
     <meta property="og:type" content="website">
 
     <meta name="twitter:card" content="summary_large_image">  
 </head>
 <body>
-  
+  <header class="site-navigation">
+        <a href="index.html"> 
+        <img id="logoimage" src="images/logo-image.svg" width="80" alt="Tiles besing showcased to portray elegance">
+        </a>
+
+         <button class="menu-button" id="menu-button" type="button"
+            aria-label="Open navigation menu" aria-expanded="false"
+            aria-controls="primary-navigation">
+            <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+
+
+        <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html"  class="active" aria-current="page">Home</a></li>
+                <li><a href="measure.html" >Measure</a></li>
+                <li><a href="tilecalculator.html">Tile Calculator</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <picture class="hero-background">
+                <source srcset="images\small-background-image-hero.webp" media="(max-width: 600px)">
+                <source srcset="images\medium-background-image.webp" media="(max-width: 1024px)">
+                <img src="images/large-background-image.webp" alt="Dark navy 3D isometric cubes background with a beautifully tiled room">
+
+            </picture>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow">Your Tile Guide</p>
+
+                <h1>Discover the Right Tile for Your Space</h1>
+
+                <p class="hero-description">
+                    From everyday ceramic tiles to elegant natural stone,
+                    explore different tile materials, their features, and
+                    where they work best.
+                </p>
+
+                <a href="#tile-gallery" class="primary-button">Explore Tile Types</a>
+            </div>
+        </section>
+
+        <section class="intro section-container">
+            <p class="eyebrow">UNDERSTAND YOUR OPTIONS</p>
+
+            <h2>Not All Tiles Are the Same</h2>
+
+            <p>
+                Tiles differ in appearance, durability, maintenance,
+                water resistance, and cost. Understanding these differences
+                can help you choose a suitable tile for your home or project.
+            </p>
+
+        </section>
+
+        <!-- json data cards -->
+         <section id="tile-gallery" class="tile-gallery section-container" aria-label="gallery-title"> 
+
+         <div class="section-heading">
+            <div>
+                <p class="eyebrow">EXPLORE THE COLLECTION</p>
+                <h2 id="gallery-title">Choose Your Tile Type</h2>
+            </div>
+
+            <p class="gallery-note">
+                 Select a tile to learn more about its features and uses.
+            </p>
+         </div>
+
+         <div class="tile-grid" id="tileGrid"></div>
+        </section>
+
+
+            <!-- tile info -->
+
+        <section id="tile-details" class="tile-details section-container" aria-label="details-title">
+                 <div id="tileInformation">
+
+                </div>
+        </section>
+         <!-- <dialog id="ceramicModal">
+            <div class="modalContent tile-details section-container"
+                 id="tile-details">
+                <button class="closeModal" type="button" aria-label="close dialog">&times;</button>
+
+                <div id="tileInformation">
+
+                </div>
+            </div>
+         </dialog> -->
+        
+         <!-- cta -->
+
+         <section class="measure-cta">
+            <div class="measure-cta-content">
+                    <p class="eyebrow">
+                        READY TO PLAN?
+                    </p> 
+            
+
+                <h2>Measure Your Space Before You Buy</h2>
+
+                <p>
+                    Knowing your floor area helps you estimate how many
+                    tiles you need and plan for cuts and wastage. 
+                </p>
+
+                <a href="measure.html" class="primary-button">
+                    <span>Open Measurement Guide</span>
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+         </section>
+         
+    </main>
+    <footer class="site-footer">
+
+    <div class="footer-contact">
+        <strong>Tile Settings</strong>
+        <a href="#"> <p>Description video</p>
+        </a>
+        <p>Final Project</p>
+        <p><a href="mailto:info@lagosenterp.ng">divonarts@gmail.com</a></p>
+       
+    </div>
+
+    <div class="socials">
+        <a href="https://github.com/Divon-git" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <img src="images/github.svg" alt="" width="26" height="26">
+        </a>
+
+        <a href="https://www.linkedin.com/in/divine-kalu-827a5926b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <img src="images/linkedin.svg" alt="" width="26" height="26">
+        </a>
+    </div>
+
+    <div class="footer-project">
+        <p> Course WDD231</p>
+        <p>Divine Kalu</p>
+        <p>&copy; <span id="currentyear"></span>Tile Settings</p>
+        <p id="lastModified"></p>
+    </div>
+
+</footer>
 </body>
 </html>
