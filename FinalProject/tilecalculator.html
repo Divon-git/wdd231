@@ -72,10 +72,10 @@
             <h2>Calculate Your Tiles</h2>
             <p>Enter your room measurements and select your preferred tile size.</p>
 
-            <form id="tileForm">
+            <form id="tileForm"  action="result.html" method="get">
                 <div class="form-group">
                             <label for="length">Room Length (metres)</label>
-                            <input type="number" id="length" name="lenght" placeholder="input a number" min="0.01" max="1000" step="any" required>
+                            <input type="number" id="length" name="length" placeholder="input a number" min="0.01" max="1000" step="any" required>
 
                         </div>
 
@@ -103,34 +103,6 @@
             </form>
         </section>
 
-        <section class="results-section" id="results" aria-label="result">
-            <h2>Your Calculation</h2>
-            <p class="result-message">
-                Your results will appear here after calculation.
-            </p>
-            <div class="result-details" hidden>
-
-                <div class="result-card">
-                    <span>Floor Area</span>
-                    <strong id="floorArea">0 m&sup2;</strong>
-                </div>
-
-                <div class="result-card">
-                    <span>Tiles Required</span>
-                    <strong id="tileCount">0</strong>
-                </div>
-
-                 <div class="result-card">
-                    <span>With 10% Extra</span>
-                    <strong id="extraTiles">0</strong>
-                </div>
-                
-            </div>
-            <p class="result-note">
-                We recommend purchasing an additional 10% to account
-                for cutting, breakage, and wastage.
-            </p>
-        </section>
 
         </main>
         <footer class="site-footer">

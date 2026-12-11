@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Divine Kalu">
+    <meta name="description" content="your result for tiles neded has been calculated">
+
+    <title>Result | Tile Settings</title>
+    <link rel="stylesheet" href="styles/normalize.css">
+
+    <link rel="icon" href="images/logo-image.ico" type="image/x-icon">
+
+    <link rel="stylesheet" href="styles/smallscreen.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/largescreens.css">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nova+Slim&display=swap" rel="stylesheet"> 
+
+
+    <script src="scripts/navigation.js" defer></script>
+    <script type="module" src="scripts/result.js"></script>
+
+    <meta property="og:tile" content="Tile Calculator | Tile Settings">
+    <meta property="og:description" content="your result for tiles neded has been calculated">
+    <meta property="og:image" content="https://divon-git.github.io/wdd231/FinalProject/images/ogimage.webp">
+    <meta property="og:url" content="https://divon-git.github.io/wdd231/FinalProject/result.html">
+    <meta property="og:type" content="website">
+
+    <meta name="twitter:card" content="summary_large_image">  
+</head>
+<body>
+     <header class="site-navigation">
+            <a href="index.html"> 
+            <img id="logoimage" src="images/logo-image.svg" width="80" alt="Tiles besing showcased to portray elegance">
+            </a>
+
+            <button class="menu-button" id="menu-button" type="button"
+                aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="primary-navigation">
+                <span class="menu-lines" aria-hidden="true"></span>
+            </button>
+
+
+            <nav class="site-nav" id="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="measure.html" >Measure</a></li>
+                    <li><a href="tilecalculator.html" class="active" aria-current="page">Tile Calculator</a></li>
+
+                </ul>
+            </nav>
+        </header>
+        <main>
+
+            <section class="Tileresult">
+                <h1>Your tile Estimation is Ready!</h1>
+                <h2>What you Need</h2>
+
+               
+        <section class="results-section" id="results" aria-label="result">
+            <h2>Your Calculation</h2>
+            <div class="result-card carton">
+                <span>You Need</span>
+                <strong id="cartons"><span class="extra"></span></strong>
+            </div>
+
+            <p class="result-message">
+                Your results should appear here after calculation.
+            </p>
+
+            <div class="estimate">  
+                <div class="result-details">
+
+                    <div class="result-card">
+                        <span>Floor Area</span>
+                        <strong id="floorArea"></strong>
+                    </div>
+
+                    <div class="result-card">
+                        <span>Tiles Required</span>
+                        <strong id="tileCount"></strong>
+                    </div>
+
+                    <!-- <div class="result-card">
+                        <span>With 10% Extra</span>
+                        <strong id="extraTiles"></strong>
+                    </div> -->
+
+                    <div class="result-card packing-point">
+                        <p class="pack">Tile Area per carton<span>(Packing Point)</span></p>
+                        <strong id="packingPoint"></strong>
+                    </div>
+                 </div>
+
+                
+                
+            </div>
+
+            <p id="clarity"></p>
+
+            <p class="result-note">
+                We recommend purchasing an additional 10% to account
+                for cutting, breakage, and wastage.
+            </p>
+        </section>
+            </section>
+            <div id="calcButton">  
+                <a  href="tilecalculator.html">Return to Calculator</a>
+            </div>
+
+        </main>
+         <footer class="site-footer">
+
+        <div class="footer-contact">
+            <strong>Tile Settings</strong>
+            <a href="https://www.loom.com/share/5f1e1237c3f441e99be7b07dc9796f81"> <p>Description video</p>
+            </a>
+            <p>Final Project</p>
+            <p><a href="mailto:info@lagosenterp.ng">divonarts@gmail.com</a></p>
+        
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/Divon-git" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <img src="images/github.svg" alt="" width="26" height="26">
+            </a>
+
+            <a href="https://www.linkedin.com/in/divine-kalu-827a5926b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <img src="images/linkedin.svg" alt="" width="26" height="26">
+            </a>
+        </div>
+
+        <div class="footer-project">
+            <p> Course WDD231</p>
+            <p>Divine Kalu</p>
+            <p>&copy; <span id="currentyear"></span>Tile Settings</p>
+            <p id="lastModified"></p>
+        </div>
+
+    </footer>
+</body>
+</html>
